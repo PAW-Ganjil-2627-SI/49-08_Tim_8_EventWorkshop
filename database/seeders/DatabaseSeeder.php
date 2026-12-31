@@ -37,5 +37,11 @@ class DatabaseSeeder extends Seeder
                 'role' => User::ROLE_USER,
             ]
         );
+        
+        $this->call([
+            EventSeeder::class,
+            TicketSeeder::class,
+            PesertaSeeder::class,
+        ]);
     }
 }
