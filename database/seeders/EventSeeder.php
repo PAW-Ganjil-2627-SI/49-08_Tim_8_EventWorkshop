@@ -30,7 +30,7 @@ class EventSeeder extends Seeder
             [
                 'judul_event'  => 'Pelatihan UI/UX Design',
                 'deskripsi'    => 'Dasar perancangan antarmuka dan pengalaman pengguna.',
-                'kategori'     => 'Desain',
+                'kategori'     => 'Teknologi',
                 'silabus'      => "Riset Pengguna\nWireframe\nPrototype\nUsability Testing",
                 'durasi_menit' => 150,
             ],
