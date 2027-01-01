@@ -27,6 +27,13 @@ class EventSeeder extends Seeder
                 'silabus'      => "SEO\nSocial Media\nIklan Berbayar",
                 'durasi_menit' => 120,
             ],
+            [
+                'judul_event'  => 'Pelatihan UI/UX Design',
+                'deskripsi'    => 'Dasar perancangan antarmuka dan pengalaman pengguna.',
+                'kategori'     => 'Desain',
+                'silabus'      => "Riset Pengguna\nWireframe\nPrototype\nUsability Testing",
+                'durasi_menit' => 150,
+            ],
         ];
 
         foreach ($data as $row) {
